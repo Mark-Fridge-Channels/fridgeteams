@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fridge Team</title>
+    <meta
+      name="description"
+      content="Fridge Team is part of Fridge Channel. Visit the main site at https://fridgechannels.com/."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="refresh" content="3;url=https://fridgechannels.com/" />
+    <link rel="preconnect" href="https://fridgechannels.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="wrap" aria-label="Fridge Team landing page">
+      <section class="card" aria-label="Primary content">
+        <div class="card-inner">
+          <div class="brand" aria-label="Brand">
+            <div class="logo" aria-hidden="true"></div>
+            <div>
+              <div class="label">Fridge Team</div>
+              <div class="value">Fridge Channel</div>
+            </div>
+          </div>
+
+          <h1>Fridge Team</h1>
+          <p class="subtitle">Fridge Team is part of Fridge Channel.</p>
+
+          <div class="primary" aria-label="Main actions">
+            <a
+              class="btn btn-primary"
+              href="https://fridgechannels.com/"
+              rel="noopener noreferrer"
+            >
+              Visit Fridge Channel
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              class="btn btn-secondary"
+              href="https://fridgechannels.com/"
+              rel="noopener noreferrer"
+            >
+              https://fridgechannels.com/
+            </a>
+          </div>
+
+          <div class="meta" aria-label="Redirect and contact">
+            <div>
+              <span class="sr-only">Status: </span>
+              Redirecting you to <code>https://fridgechannels.com/</code> in
+              <span id="countdown" aria-live="polite">3</span>s …
+            </div>
+            <div>
+              If you are not redirected, click the button/link above.
+            </div>
+            <div>
+              Contact:
+              <a href="mailto:mark@fridgechannels.com">mark@fridgechannels.com</a>
+            </div>
+          </div>
+
+          <noscript>
+            <div class="meta" aria-label="No-script notice">
+              <div>
+                JavaScript is disabled. You can still continue to the main site:
+                <a href="https://fridgechannels.com/" rel="noopener noreferrer"
+                  >https://fridgechannels.com/</a
+                >
+              </div>
+            </div>
+          </noscript>
+
+          <div class="footer" aria-label="Footer">
+            <div>© Fridge Channel</div>
+            <div>
+              <a href="https://fridgechannels.com/" rel="noopener noreferrer"
+                >Go to main site</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="side" aria-label="At a glance">
+        <section class="card" aria-label="Quick info">
+          <div class="card-inner">
+            <p class="panel-title">At a glance</p>
+            <div class="kpi" role="list">
+              <div class="row" role="listitem">
+                <div class="label">Destination</div>
+                <div class="value">
+                  <a
+                    href="https://fridgechannels.com/"
+                    rel="noopener noreferrer"
+                    >fridgechannels.com</a
+                  >
+                </div>
+              </div>
+              <div class="row" role="listitem">
+                <div class="label">Auto redirect</div>
+                <div class="value">3 seconds</div>
+              </div>
+              <div class="row" role="listitem">
+                <div class="label">Fallback</div>
+                <div class="value">Visible link + button</div>
+              </div>
+              <div class="row" role="listitem">
+                <div class="label">Email</div>
+                <div class="value">
+                  <a href="mailto:mark@fridgechannels.com"
+                    >mark@fridgechannels.com</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" aria-label="Note">
+          <div class="card-inner">
+            <p class="panel-title">Note</p>
+            <p class="subtitle">
+              This page is intentionally simple and static for long-term
+              stability and low maintenance.
+            </p>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <script>
+      (function () {
+        var destination = "https://fridgechannels.com/";
+        var seconds = 3;
+        var countdownEl = document.getElementById("countdown");
+        if (!countdownEl) return;
+
+        var interval = window.setInterval(function () {
+          seconds -= 1;
+          if (seconds < 0) seconds = 0;
+          countdownEl.textContent = String(seconds);
+          if (seconds === 0) window.clearInterval(interval);
+        }, 1000);
+
+        window.setTimeout(function () {
+          window.location.href = destination;
+        }, 3000);
+      })();
+    </script>
+  </body>
+</html>
+
